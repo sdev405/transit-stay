@@ -1,0 +1,38 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Yu Gothic UI","Hiragino Sans",sans-serif;background:#f5f7fa;color:#1f2d3d;line-height:1.7}
+a{color:#17607d}
+.note{background:#fff3cd;font-size:13px;text-align:center;padding:6px 12px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:12px 20px;background:#122b44}
+header a{color:#fff;text-decoration:none}
+.logo{font-weight:700;font-size:20px}
+nav a{margin-left:16px;font-size:14px}
+main{max-width:960px;margin:0 auto;padding:16px 16px 48px}
+h2{font-size:20px;margin:12px 0 8px}
+h3{font-size:16px;margin:8px 0}
+.hero{background:linear-gradient(135deg,#122b44,#1c6e8c);color:#fff;border-radius:14px;padding:32px 20px}
+.hero h1{font-size:24px}
+.search{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
+.search label{display:flex;flex-direction:column;font-size:13px;flex:1 1 200px}
+input,select,button{font:inherit;padding:9px 10px;border-radius:8px;border:1px solid #c5ced8;background:#fff;color:#1f2d3d}
+button{cursor:pointer}
+.btn{display:inline-block;background:#e2702f;border:0;color:#fff;border-radius:8px;padding:10px 20px;text-decoration:none}
+.btn:disabled{background:#b9c0c8;cursor:not-allowed}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin:16px 0 4px}
+.card{display:grid;grid-template-columns:160px 1fr 150px;gap:16px;background:#fff;border:1px solid #e0e6ec;border-radius:12px;padding:12px;margin-bottom:12px}
+.ph{border-radius:8px;min-height:110px;color:#fff;font-size:12px;display:flex;align-items:flex-end;padding:8px}
+.side{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:8px}
+.side strong{font-size:20px}
+.tag{display:inline-block;background:#e7f1f5;border-radius:4px;font-size:12px;padding:0 8px;margin-right:4px}
+.time{font-size:13px;color:#17607d}
+.warn{color:#b3261e;font-size:14px}
+.panel{background:#fff;border:1px solid #e0e6ec;border-radius:12px;padding:16px;margin:12px 0}
+.room{display:flex;align-items:center;gap:12px;border:1px solid #e0e6ec;border-radius:8px;padding:10px;margin-bottom:8px}
+.room span{flex:1}
+.room small{display:block;color:#5b6b7b}
+.line{position:relative;height:18px;background:#eef1f5;border-radius:4px;margin:4px 0}
+.line span{position:absolute;top:0;bottom:0}
+.busy{background:#1c6e8c}
+.clean{background:#a9d0dd}
+.hours{display:flex;justify-content:space-between;font-size:12px;color:#5b6b7b}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1px solid #e0e6ec;border-radius:8px;padding:10px 12px;margin-bottom:8px;font-size:14px}
+@media (max-width:640px){.card{grid-template-columns:1fr}.side{align-items:flex-start}}

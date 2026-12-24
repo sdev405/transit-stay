@@ -1,0 +1,30 @@
+{
+  "name": "transit-stay",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:api": "node --experimental-strip-types --watch-path=server --watch-path=src/booking.ts server/index.ts",
+    "build": "tsc --noEmit && vite build",
+    "start": "node --experimental-strip-types server/index.ts",
+    "test": "node --experimental-strip-types --test test/booking.test.ts test/api.test.ts"
+  },
+  "dependencies": {
+    "@fastify/static": "^11.0.0",
+    "fastify": "^5.12.10",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "engines": {
+    "node": ">=22.15"
+  }
+}
